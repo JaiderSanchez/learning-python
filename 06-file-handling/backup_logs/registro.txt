@@ -1,0 +1,1 @@
+Respaldo creado con pathlib -> Backup created with pathlib

@@ -1,0 +1,14 @@
+{
+    "name": "Jaider",
+    "language": "Python 3.12",
+    "completed_exercises": 100,
+    "active": true,
+    "modules": [
+        "01-basics",
+        "02-control-flow",
+        "03-functions",
+        "04-data-structures",
+        "05-modules-and-packages",
+        "06-file-handling"
+    ]
+}
